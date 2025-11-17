@@ -147,11 +147,10 @@ cython_debug/
 .uv/
 
 # Claude interactions (keep local only)
-.claude/interactions/
-.claude/reviews/
-.claude/evolution/
-
-# Keep structure but not content
+.claude/interactions/*
 !.claude/interactions/.gitkeep
+
+.claude/reviews/*
 !.claude/reviews/.gitkeep
-!.claude/evolution/.gitkeep
+
+# Evolution directory is tracked in git to record instruction changes
